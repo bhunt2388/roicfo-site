@@ -186,7 +186,6 @@ co_css='''.co{background:#F7F5F0;color:#0B2545;padding:clamp(84px,10vw,140px) 0;
 .co-top p{margin:0;color:#334155;font-size:clamp(16px,1.3vw,19px);line-height:1.7;max-width:46ch}
 .co-grid{display:grid;grid-template-columns:repeat(12,1fr);gap:18px}
 .co-card{grid-column:span 4;display:block;padding:7px;border-radius:2rem;background:rgba(11,37,69,.035);border:1px solid rgba(11,37,69,.15);color:#0B2545;text-decoration:none;transition:transform .6s cubic-bezier(.32,.72,0,1),border-color .6s cubic-bezier(.32,.72,0,1)}
-.co-card:nth-child(4),.co-card:nth-child(5){grid-column:span 6}
 .co-core{display:flex;flex-direction:column;gap:12px;height:100%;min-height:260px;padding:34px;border-radius:calc(2rem - 7px);background:#fff;box-shadow:inset 0 1px 1px rgba(255,255,255,.9);position:relative;overflow:hidden}
 .co-core::before{content:"";position:absolute;inset:0;background:radial-gradient(420px circle at var(--mx,50%) var(--my,-30%),rgba(184,138,34,.16),transparent 60%);opacity:0;transition:opacity .6s cubic-bezier(.32,.72,0,1);pointer-events:none}
 .co-card:hover .co-core::before{opacity:1}
@@ -198,8 +197,8 @@ co_css='''.co{background:#F7F5F0;color:#0B2545;padding:clamp(84px,10vw,140px) 0;
 .co-go{margin-top:auto;padding-top:20px;font-size:13.5px;font-weight:600;color:#146B3A;letter-spacing:.04em;display:flex;align-items:center;gap:12px;position:relative}
 .co-go::after{content:"";width:28px;height:1px;background:#146B3A;transition:width .6s cubic-bezier(.32,.72,0,1)}
 .co-card:hover .co-go::after{width:52px}
-@media(max-width:1000px){.co-top{grid-template-columns:1fr;gap:22px}.co-card,.co-card:nth-child(4),.co-card:nth-child(5){grid-column:span 6}.co-card:nth-child(5){grid-column:span 12}}
-@media(max-width:700px){.co-in{padding:0 22px}.co-card,.co-card:nth-child(4),.co-card:nth-child(5),.co-card:nth-child(5){grid-column:span 12}.co-core{padding:26px;min-height:0}}
+@media(max-width:1000px){.co-top{grid-template-columns:1fr;gap:22px}.co-card{grid-column:span 6}}
+@media(max-width:700px){.co-in{padding:0 22px}.co-card{grid-column:span 12}.co-core{padding:26px;min-height:0}}
 @media(prefers-reduced-motion:reduce){.co-card,.co-go::after{transition:none}.co-card:hover{transform:none}}'''
 out+=f'<style id="co-css">{co_css}</style>\n<section aria-labelledby="co-h" class="co" id="companies"><div class="co-in"><div class="co-top"><div><span class="co-k">Our companies</span><h2 id="co-h">{txt("#co-h",co)}</h2></div><p>{txt(".co-top p",co)}</p></div><div class="co-grid stg">{cards}</div></div></section>\n'
 # FOOTER
